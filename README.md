@@ -3,7 +3,13 @@
 스위치온 4주 다이어트와 걸음 수 기록을 함께 하는 건강 습관 웹 앱입니다.
 서버 없이 브라우저에서 바로 실행되며, 모든 기록은 그 브라우저의 `localStorage`에 저장됩니다.
 
-**웹 주소:** https://pepper-c-cloud.github.io/jellyme-health/
+**웹 주소:** https://pepper-c-cloud.github.io/Pepper_cloud/
+
+> 이 저장소는 GitHub Pages의 `gh-pages` 브랜치에서 배포됩니다. 내용을 고칠 때는 `main`에 푸시한 뒤 `main`을 `gh-pages`로도 올려 주세요.
+> ```
+> git push origin main
+> git push origin main:gh-pages
+> ```
 
 ## 기능
 
